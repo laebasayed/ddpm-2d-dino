@@ -111,8 +111,9 @@ x_0 = (x_t - √(1-ᾱ_t) · ε_θ) / √ᾱ_t
 x_{t-1} = √(ᾱ_{t-1}) · x_0 + √(1-ᾱ_{t-1}) · ε_θ
 ```
 
-Measured on this machine: **0.52 s for 100 samples with DDPM (1000 steps)** versus
-**0.03 s with DDIM (50 steps)** — 14.9× faster.
+Measured on this machine: **0.63 s for 100 samples with DDPM (1000 steps)** versus
+**0.02 s with DDIM (50 steps)** — about 25× faster. The exact ratio drifts between runs
+with CPU timing noise; the magnitude does not.
 
 ### 7. Explainability (bonus)
 
